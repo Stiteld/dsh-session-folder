@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session folder",
+    "description": "Directs each session's newly generated files into one folder named after the session title, so files from different sessions never mix. The folder is created lazily when the first file is written, and its name follows the session title at safe boundaries."
+  }
+}

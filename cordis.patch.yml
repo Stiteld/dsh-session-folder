@@ -1,0 +1,6 @@
+- insert:
+    - id: session-folder
+      name: dsh-session-folder
+      config:
+        parentDir: ''
+        applyToSubagents: false
